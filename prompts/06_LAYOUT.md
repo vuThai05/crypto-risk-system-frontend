@@ -14,7 +14,7 @@ Project context:
 
 ## Global Layout Model
 
-Use a "risk cockpit" layout:
+Use a "risk system" layout:
 
 ```txt
 top command bar

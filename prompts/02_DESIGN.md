@@ -122,7 +122,7 @@ Phase 1 must start in a pre-activated state:
 - Show a full-viewport overlay with:
   - the app name,
   - a one-line risk-oriented tagline,
-  - a single CTA button: "Activate Cockpit".
+  - a single CTA button: "Activate System".
 - On click:
   - CTA emits a short gradient pulse,
   - overlay fades out,

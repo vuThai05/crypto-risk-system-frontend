@@ -1,0 +1,101 @@
+/* Crypto Risk Cockpit - Design Tokens */
+/* Dark Mode (OLED) - Neon Risk Cockpit Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Background - Deep Space */
+  --bg-0: #090514;
+  --bg-1: #0D0B1A;
+  --surface-0: #1A162B;
+  --surface-glass: rgba(26, 22, 43, 0.60);
+  --border-subtle: rgba(255, 255, 255, 0.10);
+  
+  /* Text */
+  --text-0: #FFFFFF;
+  --text-1: #9CA3AF;
+  --text-2: #6B7280;
+  
+  /* Accent - Neon Purple/Blue */
+  --accent-0: #6D28D9;
+  --accent-1: #7C3AED;
+  --accent-2: #3B82F6;
+  --accent-gradient: linear-gradient(135deg, #6D28D9 0%, #7C3AED 50%, #3B82F6 100%);
+  
+  /* Risk Levels */
+  --risk-low: #14B8A6;
+  --risk-medium: #F59E0B;
+  --risk-high: #F97316;
+  --risk-extreme: #EF4444;
+  
+  /* Change Indicators */
+  --change-positive: #10B981;
+  --change-negative: #EF4444;
+  
+  /* Status */
+  --status-fresh: #10B981;
+  --status-lagging: #F59E0B;
+  --status-stale: #EF4444;
+  
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  
+  /* Layout */
+  --command-bar-height: 64px;
+  --status-strip-height: 48px;
+  --left-rail-width: 260px;
+  --right-rail-width: 340px;
+  
+  /* Shadows */
+  --shadow-glow-sm: 0 0 20px rgba(109, 40, 217, 0.3);
+  --shadow-glow-md: 0 0 40px rgba(109, 40, 217, 0.4);
+  --shadow-glow-lg: 0 0 60px rgba(109, 40, 217, 0.5);
+  
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-normal: 240ms;
+  --duration-slow: 400ms;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 100%);
+  color: var(--text-0);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-0);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-2);
+}
